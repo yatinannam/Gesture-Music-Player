@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesture Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+
+<link rel="icon" type="image/png" href="fav.png">
+<link rel="apple-touch-icon" href="fav.png">
+
+
+  <!-- MediaPipe Hands & Camera Utils -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Gesture Music Player</h1>
+
+    <div class="player">
+      <p id="song-name">Song: --</p>
+      <p id="status">Status: Stopped</p>
+      <p id="gesture-text">Show your hand to start...</p>
+    </div>
+
+    <!-- Keep video element but hide it (we draw its frames onto canvas) -->
+    <video id="input_video" autoplay playsinline muted></video>
+    <canvas id="output_canvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
