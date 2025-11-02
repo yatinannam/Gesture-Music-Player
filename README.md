@@ -57,9 +57,9 @@ Then, using **JavaScript logic**, it classifies gestures based on the position o
 ```
 gesture-music-player/
 │
-├── index.html # Main UI structure
-├── style.css # Aesthetic styling (warm tone)
-├── script.js # Core logic (hand detection & music control)
+├── index.html
+├── style.css
+├── script.js
 │
 ├── songs/
 │ ├── song1.mp3
